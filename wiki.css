@@ -45,3 +45,5 @@
 
 .source-symbol{width:48px;height:48px;flex:0 0 48px;display:block}.stat-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}.stat-cards div{padding:16px 8px;text-align:center;border:1px solid #b9cbb4;background:#f0f5eb}.stat-cards b{display:block;color:#355b3d;font-size:27px;line-height:1.2}.stat-cards small{display:block;margin-top:5px}.stat-cards + .notice{margin:15px 0 20px}@media(max-width:760px){.stat-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .recipe-note{display:block;font-size:11px;color:#68766c;margin-top:4px;max-width:165px}
+
+.home-two{grid-template-columns:minmax(0,1fr)}.item-effect{font-size:1.05rem;line-height:1.7}
